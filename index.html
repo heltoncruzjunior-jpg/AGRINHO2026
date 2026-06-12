@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AgroVerde • Futuro Sustentável</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="https://via.placeholder.com/32x32/228B22/FFFFFF?text=🌱" type="image/x-icon">
+</head>
+<body>
+    <!-- HEADER -->
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span class="logo-icon">🌱</span>
+                <span>AgroVerde</span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#quiz">Quiz</a></li>
+                <li><a href="#simulador">Simulador</a></li>
+                <li><a href="#tecnologias">Tecnologias</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+            <button id="darkModeBtn" class="dark-mode-btn">🌙</button>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h1>Agro Forte,<br>Futuro Sustentável</h1>
+            <p>Equilíbrio entre produção e meio ambiente com tecnologia e consciência</p>
+            <a href="#quiz" class="cta-button">Teste seus conhecimentos</a>
+        </div>
+        <div class="hero-overlay"></div>
+    </section>
+
+    <!-- SOBRE -->
+    <section id="sobre" class="section">
+        <div class="container">
+            <h2 class="section-title">O Equilíbrio no Campo</h2>
+            <div class="grid-2">
+                <div class="card">
+                    <h3>🌍 Sustentabilidade</h3>
+                    <p>Produzir mais com menos impacto ambiental. Agricultura de precisão, rotação de culturas e preservação de matas ciliares.</p>
+                </div>
+                <div class="card">
+                    <h3>🤖 Tecnologia no Agro</h3>
+                    <p>Drones, sensores IoT, IA para previsão de pragas e otimização de recursos. O futuro já chegou ao campo.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- QUIZ -->
+    <section id="quiz" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">🧠 Quiz Agro Sustentável</h2>
+            <div id="quiz-container" class="quiz-box">
+                <div id="question-container">
+                    <h3 id="question-text"></h3>
+                    <div id="options"></div>
+                </div>
+                <div id="result" class="hidden">
+                    <h3>Resultado</h3>
+                    <p id="score-text"></p>
+                    <button onclick="restartQuiz()" class="cta-button">Refazer Quiz</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- SIMULADOR -->
+    <section id="simulador" class="section">
+        <div class="container">
+            <h2 class="section-title">💧 Simulador de Irrigação Inteligente</h2>
+            <div class="simulator">
+                <div class="form-group">
+                    <label>Área da lavoura (hectares):</label>
+                    <input type="number" id="area" value="10" min="1">
+                </div>
+                <div class="form-group">
+                    <label>Tipo de cultura:</label>
+                    <select id="cultura">
+                        <option value="1.2">Soja</option>
+                        <option value="1.5">Milho</option>
+                        <option value="0.8">Feijão</option>
+                        <option value="2.0">Hortaliças</option>
+                    </select>
+                </div>
+                <button onclick="calcularIrrigacao()" class="cta-button">Calcular Consumo</button>
+                
+                <div id="resultado-simulador" class="hidden resultado">
+                    <h3>Resultado da Simulação</h3>
+                    <p id="sim-result"></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TECNOLOGIAS -->
+    <section id="tecnologias" class="section bg-light">
+        <div class="container">
+            <h2 class="section-title">🚜 Inovações Tecnológicas</h2>
+            <div class="grid-3">
+                <div class="tech-card">
+                    <div class="tech-icon">🛰️</div>
+                    <h3>Drones de Monitoramento</h3>
+                    <p>Identificam pragas e deficiências nutricionais com precisão milimétrica.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">📡</div>
+                    <h3>Sensores IoT</h3>
+                    <p>Monitoram umidade do solo, temperatura e aplicam irrigação automática.</p>
+                </div>
+                <div class="tech-card">
+                    <div class="tech-icon">🌱</div>
+                    <h3>IA no Plantio</h3>
+                    <p>Previsão de clima, recomendação de plantio e otimização de defensivos.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato" class="section">
+        <div class="container">
+            <h2 class="section-title">Vamos Conversar?</h2>
+            <form id="contact-form" class="contact-form">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+                <input type="email" id="email" placeholder="Seu e-mail" required>
+                <textarea id="mensagem" placeholder="Sua mensagem ou dica sustentável" rows="5" required></textarea>
+                <button type="submit" class="cta-button">Enviar Mensagem</button>
+            </form>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 AgroVerde - Projeto Agrinho Ensino Médio</p>
+            <p>Feito com ❤️ e código limpo para um futuro mais verde</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
